@@ -10,14 +10,9 @@ NexusTetris - A classic Tetris game built with Python and Pygame.
 python3 tetris_gui.py
 ```
 
-Or with full path:
-```bash
-/opt/ anaconda3/ bin/python ~/Dev/ tetris/ tetris_ gui. py
-```
-
 ## Architecture
 
-Single-file implementation: `tetris_ gui. py`
+Single-file implementation: `tetris_gui.py`
 
 - **GameState** enum: START, PLAY, PAUSE, GAME_ OVER
 - **Piece** class: Tetromino with rotation and cells

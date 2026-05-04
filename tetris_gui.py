@@ -226,7 +226,7 @@ def draw_game(screen, game):
 
     ctrl_y = 350
     screen.blit(font_small.render("CONTROLS", True, (150, 150, 150)), (side_x, ctrl_y))
-    controls = ["<- -> Move", "v Rotate", "^ Hard", "SPACE Soft", "P Pause", "R Restart"]
+    controls = ["<- -> Move", "^ Soft", "v Hard", "SPACE Rotate", "P Pause", "R Restart"]
     for i, ctrl in enumerate(controls):
         screen.blit(font_small.render(ctrl, True, (100, 100, 100)), (side_x, ctrl_y + 25 + i * 20))
 
